@@ -1,0 +1,55 @@
+{
+    "type": "FeatureCollection",
+    "name": "australianarrabeen_polygon",
+    "crs": {
+        "type": "name",
+        "properties": {
+            "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+        }
+    },
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "Name": "Polygon 1",
+                "description": null,
+                "timestamp": null,
+                "begin": null,
+                "end": null,
+                "altitudeMode": null,
+                "tessellate": -1,
+                "extrude": 0,
+                "visibility": -1,
+                "drawOrder": null,
+                "icon": null
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            151.29416017849223,
+                            -33.740609827816364
+                        ],
+                        [
+                            151.3173344643809,
+                            -33.740609827816364
+                        ],
+                        [
+                            151.3173344643809,
+                            -33.69449020757253
+                        ],
+                        [
+                            151.29416017849223,
+                            -33.69449020757253
+                        ],
+                        [
+                            151.29416017849223,
+                            -33.740609827816364
+                        ]
+                    ]
+                ]
+            }
+        }
+    ]
+}

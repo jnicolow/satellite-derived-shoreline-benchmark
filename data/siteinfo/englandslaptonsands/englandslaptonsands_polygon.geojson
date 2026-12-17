@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "englandslaptonsands_polygon",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "Name": "Polygon 1", "description": null, "timestamp": null, "begin": null, "end": null, "altitudeMode": null, "tessellate": -1, "extrude": 0, "visibility": -1, "drawOrder": null, "icon": null }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -3.61683431521695, 50.26135411547299 ], [ -3.617482681868012, 50.311487095969063 ], [ -3.658868884960452, 50.311259928564631 ], [ -3.658177069546826, 50.26112734948731 ], [ -3.61683431521695, 50.26135411547299 ] ] ] } }
+]
+}

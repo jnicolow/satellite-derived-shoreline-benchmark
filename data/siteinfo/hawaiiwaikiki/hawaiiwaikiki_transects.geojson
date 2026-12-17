@@ -1,0 +1,435 @@
+{
+     "type": "FeatureCollection",
+     "name": [
+          "usa_HI_",
+          "Oahu",
+          "_11_27_2023",
+          "_transects"
+     ],
+     "crs": {
+          "type": "name",
+          "properties": {
+               "name": "urn:ogc:def:crs:EPSG::32604"
+          }
+     },
+     "features": [
+          {
+               "type": "Feature",
+               "geometry": {
+                    "type": "LineString",
+                    "coordinates": [
+                         [
+                              621873.245653,
+                              2353073.938843
+                         ],
+                         [
+                              621712.307342,
+                              2352880.077917
+                         ]
+                    ]
+               },
+               "properties": {
+                    "id": "usa_HI_Oahu00700002",
+                    "site_id": "usa_HI_Oahu0070",
+                    "scoord": 0,
+                    "name": "oahu0070_0002"
+               }
+          },
+          {
+               "type": "Feature",
+               "geometry": {
+                    "type": "LineString",
+                    "coordinates": [
+                         [
+                              621848.28409,
+                              2353086.757746
+                         ],
+                         [
+                              621697.042768,
+                              2352893.512745
+                         ]
+                    ]
+               },
+               "properties": {
+                    "id": "usa_HI_Oahu00700003",
+                    "site_id": "usa_HI_Oahu0070",
+                    "scoord": 0,
+                    "name": "oahu0070_0003"
+               }
+          },
+          {
+               "type": "Feature",
+               "geometry": {
+                    "type": "LineString",
+                    "coordinates": [
+                         [
+                              621823.191368,
+                              2353099.038894
+                         ],
+                         [
+                              621682.001039,
+                              2352906.295868
+                         ]
+                    ]
+               },
+               "properties": {
+                    "id": "usa_HI_Oahu00700004",
+                    "site_id": "usa_HI_Oahu0070",
+                    "scoord": 0,
+                    "name": "oahu0070_0004"
+               }
+          },
+          {
+               "type": "Feature",
+               "geometry": {
+                    "type": "LineString",
+                    "coordinates": [
+                         [
+                              621798.9504,
+                              2353112.159601
+                         ],
+                         [
+                              621666.200488,
+                              2352917.693599
+                         ]
+                    ]
+               },
+               "properties": {
+                    "id": "usa_HI_Oahu00700005",
+                    "site_id": "usa_HI_Oahu0070",
+                    "scoord": 0,
+                    "name": "oahu0070_0005"
+               }
+          },
+          {
+               "type": "Feature",
+               "geometry": {
+                    "type": "LineString",
+                    "coordinates": [
+                         [
+                              621777.003553,
+                              2353128.496111
+                         ],
+                         [
+                              621650.254689,
+                              2352928.737835
+                         ]
+                    ]
+               },
+               "properties": {
+                    "id": "usa_HI_Oahu00700006",
+                    "site_id": "usa_HI_Oahu0070",
+                    "scoord": 0,
+                    "name": "oahu0070_0006"
+               }
+          },
+          {
+               "type": "Feature",
+               "geometry": {
+                    "type": "LineString",
+                    "coordinates": [
+                         [
+                              621754.331345,
+                              2353143.967774
+                         ],
+                         [
+                              621634.327426,
+                              2352939.256106
+                         ]
+                    ]
+               },
+               "properties": {
+                    "id": "usa_HI_Oahu00700007",
+                    "site_id": "usa_HI_Oahu0070",
+                    "scoord": 0,
+                    "name": "oahu0070_0007"
+               }
+          },
+          {
+               "type": "Feature",
+               "geometry": {
+                    "type": "LineString",
+                    "coordinates": [
+                         [
+                              621730.465633,
+                              2353157.637033
+                         ],
+                         [
+                              621618.523398,
+                              2352949.072558
+                         ]
+                    ]
+               },
+               "properties": {
+                    "id": "usa_HI_Oahu00700008",
+                    "site_id": "usa_HI_Oahu0070",
+                    "scoord": 0,
+                    "name": "oahu0070_0008"
+               }
+          },
+          {
+               "type": "Feature",
+               "geometry": {
+                    "type": "LineString",
+                    "coordinates": [
+                         [
+                              621705.582851,
+                              2353169.603442
+                         ],
+                         [
+                              621603.069902,
+                              2352958.201354
+                         ]
+                    ]
+               },
+               "properties": {
+                    "id": "usa_HI_Oahu00700009",
+                    "site_id": "usa_HI_Oahu0070",
+                    "scoord": 0,
+                    "name": "oahu0070_0009"
+               }
+          },
+          {
+               "type": "Feature",
+               "geometry": {
+                    "type": "LineString",
+                    "coordinates": [
+                         [
+                              621680.216704,
+                              2353180.738297
+                         ],
+                         [
+                              621588.392249,
+                              2352966.694981
+                         ]
+                    ]
+               },
+               "properties": {
+                    "id": "usa_HI_Oahu00700010",
+                    "site_id": "usa_HI_Oahu0070",
+                    "scoord": 0,
+                    "name": "oahu0070_0010"
+               }
+          },
+          {
+               "type": "Feature",
+               "geometry": {
+                    "type": "LineString",
+                    "coordinates": [
+                         [
+                              621656.87425,
+                              2353197.597899
+                         ],
+                         [
+                              621574.458235,
+                              2352974.007465
+                         ]
+                    ]
+               },
+               "properties": {
+                    "id": "usa_HI_Oahu00700011",
+                    "site_id": "usa_HI_Oahu0070",
+                    "scoord": 0,
+                    "name": "oahu0070_0011"
+               }
+          },
+          {
+               "type": "Feature",
+               "geometry": {
+                    "type": "LineString",
+                    "coordinates": [
+                         [
+                              621632.600579,
+                              2353214.521595
+                         ],
+                         [
+                              621560.532004,
+                              2352979.085865
+                         ]
+                    ]
+               },
+               "properties": {
+                    "id": "usa_HI_Oahu00700012",
+                    "site_id": "usa_HI_Oahu0070",
+                    "scoord": 0,
+                    "name": "oahu0070_0012"
+               }
+          },
+          {
+               "type": "Feature",
+               "geometry": {
+                    "type": "LineString",
+                    "coordinates": [
+                         [
+                              621602.786213,
+                              2353213.174292
+                         ],
+                         [
+                              621545.45816,
+                              2352981.804936
+                         ]
+                    ]
+               },
+               "properties": {
+                    "id": "usa_HI_Oahu00700013",
+                    "site_id": "usa_HI_Oahu0070",
+                    "scoord": 0,
+                    "name": "oahu0070_0013"
+               }
+          },
+          {
+               "type": "Feature",
+               "geometry": {
+                    "type": "LineString",
+                    "coordinates": [
+                         [
+                              621575.330372,
+                              2353218.107872
+                         ],
+                         [
+                              621528.567589,
+                              2352983.300194
+                         ]
+                    ]
+               },
+               "properties": {
+                    "id": "usa_HI_Oahu00700014",
+                    "site_id": "usa_HI_Oahu0070",
+                    "scoord": 0,
+                    "name": "oahu0070_0014"
+               }
+          },
+          {
+               "type": "Feature",
+               "geometry": {
+                    "type": "LineString",
+                    "coordinates": [
+                         [
+                              621549.575778,
+                              2353229.353526
+                         ],
+                         [
+                              621509.44856,
+                              2352983.515398
+                         ]
+                    ]
+               },
+               "properties": {
+                    "id": "usa_HI_Oahu00700015",
+                    "site_id": "usa_HI_Oahu0070",
+                    "scoord": 0,
+                    "name": "oahu0070_0015"
+               }
+          },
+          {
+               "type": "Feature",
+               "geometry": {
+                    "type": "LineString",
+                    "coordinates": [
+                         [
+                              621522.871544,
+                              2353231.346895
+                         ],
+                         [
+                              621487.262056,
+                              2352982.690274
+                         ]
+                    ]
+               },
+               "properties": {
+                    "id": "usa_HI_Oahu00700016",
+                    "site_id": "usa_HI_Oahu0070",
+                    "scoord": 0,
+                    "name": "oahu0070_0016"
+               }
+          },
+          {
+               "type": "Feature",
+               "geometry": {
+                    "type": "LineString",
+                    "coordinates": [
+                         [
+                              621496.231314,
+                              2353227.275649
+                         ],
+                         [
+                              621461.550734,
+                              2352982.209312
+                         ]
+                    ]
+               },
+               "properties": {
+                    "id": "usa_HI_Oahu00700017",
+                    "site_id": "usa_HI_Oahu0070",
+                    "scoord": 0,
+                    "name": "oahu0070_0017"
+               }
+          },
+          {
+               "type": "Feature",
+               "geometry": {
+                    "type": "LineString",
+                    "coordinates": [
+                         [
+                              621470.818033,
+                              2353223.387082
+                         ],
+                         [
+                              621431.752274,
+                              2352981.566696
+                         ]
+                    ]
+               },
+               "properties": {
+                    "id": "usa_HI_Oahu00700018",
+                    "site_id": "usa_HI_Oahu0070",
+                    "scoord": 0,
+                    "name": "oahu0070_0018"
+               }
+          },
+          {
+               "type": "Feature",
+               "geometry": {
+                    "type": "LineString",
+                    "coordinates": [
+                         [
+                              621447.494227,
+                              2353219.795386
+                         ],
+                         [
+                              621410.639833,
+                              2352985.767963
+                         ]
+                    ]
+               },
+               "properties": {
+                    "id": "usa_HI_Oahu00700019",
+                    "site_id": "usa_HI_Oahu0070",
+                    "scoord": 0,
+                    "name": "oahu0070_0019"
+               }
+          },
+          {
+               "type": "Feature",
+               "geometry": {
+                    "type": "LineString",
+                    "coordinates": [
+                         [
+                              621425.615481,
+                              2353216.426219
+                         ],
+                         [
+                              621388.884484,
+                              2352986.397303
+                         ]
+                    ]
+               },
+               "properties": {
+                    "id": "usa_HI_Oahu00700020",
+                    "site_id": "usa_HI_Oahu0070",
+                    "scoord": 0,
+                    "name": "oahu0070_0020"
+               }
+          }
+     ]
+}

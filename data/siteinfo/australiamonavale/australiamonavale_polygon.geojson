@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "australiamonavale_polygon",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "Name": "Polygon 1", "description": null, "timestamp": null, "begin": null, "end": null, "altitudeMode": null, "tessellate": -1, "extrude": 0, "visibility": -1, "drawOrder": null, "icon": null }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 151.31863939008656, -33.685881753770573 ], [ 151.31863939008656, -33.67427807708787 ], [ 151.30835291268329, -33.67427807708787 ], [ 151.30835291268329, -33.685881753770573 ], [ 151.31863939008656, -33.685881753770573 ] ] ] } }
+]
+}

@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "englandperranporth_polygon",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "Name": "Polygon 1", "description": null, "timestamp": null, "begin": null, "end": null, "altitudeMode": null, "tessellate": -1, "extrude": 0, "visibility": -1, "drawOrder": null, "icon": null }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -5.112764825958157, 50.343383300415645 ], [ -5.114318274930129, 50.378349855578108 ], [ -5.169992791760501, 50.377324087566826 ], [ -5.168398514330166, 50.342358797588503 ], [ -5.112764825958157, 50.343383300415645 ] ] ] } }
+]
+}

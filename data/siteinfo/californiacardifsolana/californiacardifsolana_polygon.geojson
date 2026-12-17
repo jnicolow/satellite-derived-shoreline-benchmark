@@ -1,0 +1,55 @@
+{
+    "type": "FeatureCollection",
+    "name": "californiacardifsolana_polygon",
+    "crs": {
+        "type": "name",
+        "properties": {
+            "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+        }
+    },
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "Name": "Polygon 1",
+                "description": null,
+                "timestamp": null,
+                "begin": null,
+                "end": null,
+                "altitudeMode": null,
+                "tessellate": -1,
+                "extrude": 0,
+                "visibility": -1,
+                "drawOrder": null,
+                "icon": null
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -117.28470662260113,
+                            32.97509640645589
+                        ],
+                        [
+                            -117.26685383939801,
+                            32.97509640645589
+                        ],
+                        [
+                            -117.26685383939801,
+                            33.01627307910388
+                        ],
+                        [
+                            -117.28470662260113,
+                            33.01627307910388
+                        ],
+                        [
+                            -117.28470662260113,
+                            32.97509640645589
+                        ]
+                    ]
+                ]
+            }
+        }
+    ]
+}

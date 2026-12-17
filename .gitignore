@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Benchmark data products (site geometry in data/siteinfo/ is tracked)
+data/ground_truth/
+data/sat_images/
+data/pred_masks/
+data/transect_intersections/
+data/models/
+data/planetscope/
+
+# Scratch from repo scaffolding
+_nb_sources/
+_inspect_nbs.py
+_copy_from_sdsbench.py
+_make_notebooks.py
+_smoke_test.py
+_import_check.py

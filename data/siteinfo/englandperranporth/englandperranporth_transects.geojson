@@ -1,0 +1,17 @@
+{
+"type": "FeatureCollection",
+"name": "englandperranporth_transects",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "name": "7a01435" }, "geometry": { "type": "LineString", "coordinates": [ [ -5.15862772575939, 50.346813203460357 ], [ -5.163045348906467, 50.348277776290615 ] ] } },
+{ "type": "Feature", "properties": { "name": "7a01438" }, "geometry": { "type": "LineString", "coordinates": [ [ -5.153163991377823, 50.346889714822076 ], [ -5.162578679652423, 50.349147532582137 ] ] } },
+{ "type": "Feature", "properties": { "name": "7a01441" }, "geometry": { "type": "LineString", "coordinates": [ [ -5.142969267508841, 50.346428260552571 ], [ -5.162049048094592, 50.350062226391664 ] ] } },
+{ "type": "Feature", "properties": { "name": "7a01444" }, "geometry": { "type": "LineString", "coordinates": [ [ -5.140214231324547, 50.347285346764565 ], [ -5.161353602067422, 50.351307620656733 ] ] } },
+{ "type": "Feature", "properties": { "name": "7a01448" }, "geometry": { "type": "LineString", "coordinates": [ [ -5.13867125047372, 50.34882943260515 ], [ -5.160511482811954, 50.352985930082973 ] ] } },
+{ "type": "Feature", "properties": { "name": "7a01454" }, "geometry": { "type": "LineString", "coordinates": [ [ -5.136292656497186, 50.351133302880946 ], [ -5.159368471696873, 50.355529279368653 ] ] } },
+{ "type": "Feature", "properties": { "name": "7a01464" }, "geometry": { "type": "LineString", "coordinates": [ [ -5.13105232334075, 50.354828254090229 ], [ -5.157669176884687, 50.35983067981509 ] ] } },
+{ "type": "Feature", "properties": { "name": "7a01477" }, "geometry": { "type": "LineString", "coordinates": [ [ -5.125838498553054, 50.361499579863214 ], [ -5.155890295576239, 50.365208866438195 ] ] } },
+{ "type": "Feature", "properties": { "name": "7a01487" }, "geometry": { "type": "LineString", "coordinates": [ [ -5.12490817243384, 50.36595945768029 ], [ -5.154431239935545, 50.36960706928717 ] ] } },
+{ "type": "Feature", "properties": { "name": "7a01497" }, "geometry": { "type": "LineString", "coordinates": [ [ -5.119565097297847, 50.369836151746753 ], [ -5.153500767920724, 50.374032865404423 ] ] } }
+]
+}
